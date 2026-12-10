@@ -1,0 +1,6 @@
+chroma_db/
+discord-api-docs/
+__pycache__/
+.env
+cloudflared
+*.log

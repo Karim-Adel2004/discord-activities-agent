@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-ollama
+langchain-groq
+chromadb
+sentence-transformers
+rank_bm25
+streamlit
+requests
+pillow
